@@ -1,1 +1,6 @@
-const CONFIG = { endpoint: 'PASTE_APPS_SCRIPT_EXEC_URL', contact: 'REPLACE_WITH_OFFICIAL_EMAIL', retention: 'REPLACE_WITH_RETENTION_PERIOD', termsVersion: '2.0' };
+const CONFIG = {
+  endpoint: 'https://script.google.com/macros/s/AKfycbzjWcFTQStFtZyxBYwuke68P-8LWpNtu88GxHb22xLYgaOtnnHzPNFmeEmAcMzlq2I/exec',
+  contact: 'irl.datingshow@gmail.com',
+  retention: '90 days',
+  termsVersion: '2.0'
+};
